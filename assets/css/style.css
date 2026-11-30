@@ -228,6 +228,7 @@ a:hover { color: var(--bunny); }
   padding-left: 14px; border-left: 4px solid var(--bunny);
 }
 .doc h2:first-of-type { margin-top: 0; }
+.doc .profile + h2 { margin-top: 64px; } /* a heading after an info table, e.g. the event page */
 .doc p, .doc li { font-size: 15px; }
 .doc ul, .doc ol { padding-left: 1.4em; }
 .doc li + li { margin-top: 6px; }

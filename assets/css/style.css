@@ -79,7 +79,7 @@ a:hover { color: var(--bunny); }
 .site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--bunny); }
 
 /* ---------- Hero ---------- */
-.hero { background: var(--night); color: var(--on-dark); }
+.hero { background: var(--paper); color: var(--ink); }
 
 /* Key art fills the width. The eyes sit at the image centre, so the copy
    centred on top of it always lands on the eyes (as on the Vstar wiki). */
@@ -88,9 +88,9 @@ a:hover { color: var(--bunny); }
   height: clamp(460px, 58vw, 86vh);
 }
 .hero-art img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
-.hero-art::after { /* fade the bottom into the night */
+.hero-art::after { /* fade the bottom into the page */
   content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 28%;
-  background: linear-gradient(to bottom, transparent, var(--night));
+  background: linear-gradient(to bottom, transparent, var(--paper));
 }
 
 .hero-copy {
@@ -126,7 +126,7 @@ a:hover { color: var(--bunny); }
 
 .hero-lead {
   margin: 0; padding: 8px 0 clamp(48px, 7vw, 88px);
-  max-width: 40em; color: var(--on-dark-soft); font-size: 15px;
+  max-width: 40em; color: var(--ink-soft); font-size: 15px;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -141,7 +141,7 @@ a:hover { color: var(--bunny); }
 
 /* ---------- Sections ---------- */
 .section { padding: clamp(64px, 9vw, 112px) 0; }
-.section + .section { border-top: 1px solid var(--line); }
+.section + .section, .hero + .section { border-top: 1px solid var(--line); }
 
 .section-title {
   display: flex; align-items: center; gap: 12px;

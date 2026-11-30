@@ -5,6 +5,7 @@ Radiant Bunny Studio株式会社のコーポレートサイト。GitHub Pagesで
 ## 構成
 - `index.html` トップ（ニュース最新3件・スタジオ紹介・事業内容・会社概要・お問い合わせ）
 - `news.html` ニュース一覧（すべての記事）
+- `startup-japan-expo-2026-winter.html` Startup JAPAN EXPO 2026【冬】出展案内（ニュースからリンク）
 - `career.html` 採用情報（いまは募集なし。TTSエンジニアの募集文はコミット bc00cf5 の版にある）
 - `privacy.html` プライバシーポリシー（App Storeのプライバシーポリシー URL）
 - `support.html` サポート・お問い合わせ（App Storeのサポート URL）
